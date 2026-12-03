@@ -152,7 +152,7 @@ def _concat(arquivos, dest):
 
 
 def _trilha(base, total):
-    """Trilha de fundo baixada pelo inemavox (musica_v1.py). Opcional: sem ela o filme sai só com vozes."""
+    """Trilha de fundo baixada pelo arckhevox (musica_v1.py). Opcional: sem ela o filme sai só com vozes."""
     t = sorted((base / 'trilha').glob('*.mp3')) if (base / 'trilha').exists() else []
     return t[0] if t else None
 

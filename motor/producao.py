@@ -1,6 +1,6 @@
 """Produção (06): fichas visuais, imagens dos planos, vozes e animação das cenas-chave.
 
-Tudo em ~/projetos/output/motor-microdramas/<hid>/. Cada arquivo pronto é pulado na próxima rodada
+Tudo em ~/projetos/output/arckhe-motor-microdramas/<hid>/. Cada arquivo pronto é pulado na próxima rodada
 (retomada sem refazer, sem gastar de novo). `refazer=True` apaga só o que é da cena pedida.
 """
 import json
@@ -14,10 +14,10 @@ from .memoria import Memoria
 
 ESTILOS = {
     'manhua': 'manhua-style digital illustration, semi-realistic webcomic look, soft cel shading, '
-              'cinematic lighting, rich colors, detailed background',
-    '3d-chines': 'stylized 3D animated film look, cinematic lighting, expressive faces, soft global illumination',
-    'realista': 'photorealistic cinematic still, 35mm film look, natural skin texture, shallow depth of field',
-    '3d-estilizado': 'stylized 3D render, clean shapes, soft lighting, toy-like but cinematic',
+              'carckhetic lighting, rich colors, detailed background',
+    '3d-chines': 'stylized 3D animated film look, carckhetic lighting, expressive faces, soft global illumination',
+    'realista': 'photorealistic carckhetic still, 35mm film look, natural skin texture, shallow depth of field',
+    '3d-estilizado': 'stylized 3D render, clean shapes, soft lighting, toy-like but carckhetic',
 }
 FIM = 'No text, no letters, no captions, no speech bubbles, no watermark.'
 
@@ -188,7 +188,7 @@ def produzir(hid, so=None, video=None, aprovado=None, seco=False, refazer=False)
             limpar_cena(base, n)
     # fase 1: todas as imagens (as animações dependem delas)
     img_ok = {n: imagens_cena(m, n, base) for n in cenas}
-    # fase 2: vozes (inemavox, uma por vez) em paralelo com as animações (Agnes e Kling ao mesmo tempo)
+    # fase 2: vozes (arckhevox, uma por vez) em paralelo com as animações (Agnes e Kling ao mesmo tempo)
     def todas_vozes():
         return {n: vozes_cena(m, n, base) for n in cenas}
 

@@ -1,9 +1,9 @@
 """Modo estúdio: versões (takes) de cada plano e de cada fala, escolha, notas do diretor e fila da noite.
 
-Tudo usa os motores que o projeto já tem (Agnes para imagem e vídeo, chatterbox do inemavox para voz).
+Tudo usa os motores que o projeto já tem (Agnes para imagem e vídeo, chatterbox do arckhevox para voz).
 Nenhum modelo novo, nada pago: o Kling continua só no `produzir --aprovado`.
 
-Arquivos, em ~/projetos/output/motor-microdramas/<hid>/:
+Arquivos, em ~/projetos/output/arckhe-motor-microdramas/<hid>/:
   takes/<plano>/img-0.png        a imagem que já existia (guardada antes da primeira versão nova)
   takes/<plano>/img-N.png        versões novas (N = 1, 2, …)
   takes/<plano>/vid-agnes-N.mp4  versões de animação dos planos marcados `animar`

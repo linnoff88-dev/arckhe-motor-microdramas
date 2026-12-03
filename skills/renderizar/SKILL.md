@@ -15,4 +15,4 @@ Código: `motor/render.py`. Só FFmpeg.
   cartão "CONTINUA…".
 - Episódios: `episodios/<variante>/epNN.mp4`, cortados nas cenas `fim_de_episodio` do arco.
 - `--so N` refaz só a cena N e reaproveita as outras (o filme é remontado por concatenação).
-- Trilha: `python3 motor.py trilha <hid> --busca "..."` (inemavox `musica_v1.py`, licença na saída).
+- Trilha: `python3 motor.py trilha <hid> --busca "..."` (arckhevox `musica_v1.py`, licença na saída).

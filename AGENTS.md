@@ -8,7 +8,7 @@ nos portões.
 - **StoryEngine** (o ativo principal): premissa → personagens → arco → cenas, com a memória narrativa
   em `historias/<id>/*.json`. Nunca escreva a história inteira de uma vez: cada cena lê a memória.
 - **SceneEngine**: cada cena vira planos (`historias/<id>/cenas/NN.planos.json`).
-- **DramaEngine**: imagens, vozes, animação, render, episódios (`~/projetos/output/motor-microdramas/<id>/`).
+- **DramaEngine**: imagens, vozes, animação, render, episódios (`~/projetos/output/arckhe-motor-microdramas/<id>/`).
 
 ## Fluxo (um comando por passo, cada um pode ser refeito sozinho)
 ```
@@ -46,7 +46,7 @@ para `render`. O Kling não entra no estúdio (continua só no `produzir --aprov
 
 ## Regras
 - LLM só pela assinatura (`claude -p`). Imagem e vídeo: Agnes (grátis) e Kling (CLI oficial, assinatura).
-  Nada de fal, kie, inemaimg, ElevenLabs.
+  Nada de fal, kie, arckheimg, ElevenLabs.
 - Reproduza a estrutura narrativa, nunca a história, os nomes ou o universo de uma novela existente.
 - Espera longa (lote do Kling, render de horas): escreva `CONTINUAR.md` e registre no vigia `continua`.
 - Falha corrigida → uma linha no `FALHAS.md`.

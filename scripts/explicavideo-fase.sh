@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Roda uma fase AGENTE do /explicavideo (ficha ou visual) pela sessão, igual ao inemaccbot:
+# Roda uma fase AGENTE do /explicavideo (ficha ou visual) pela sessão, igual ao arckheccbot:
 # renderiza o prompt do explicavideos com {{input}} {{ref}} {{pasta}} {{saida}} e chama `claude -p` (assinatura)
 # dentro de ~/projetos/explicavideos. As fases de script (avatar, entrega) rodam direto: bot/avatar.sh, bot/entrega.sh.
 #   scripts/explicavideo-fase.sh ficha  <pasta> <arquivo-com-o-pedido> "<ref>"

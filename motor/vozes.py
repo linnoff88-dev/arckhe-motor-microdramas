@@ -1,7 +1,7 @@
-"""Vozes pelo inemavox (local): refs novas criadas pelo Edge TTS + clonagem de timbre no chatterbox.
+"""Vozes pelo arckhevox (local): refs novas criadas pelo Edge TTS + clonagem de timbre no chatterbox.
 
 - `criar_refs()` gera, para cada voz `edge-*` do config, uma ref de 10 s (WAV 24 kHz mono, loudnorm).
-- `falar()` manda texto + ref ao inemavox (/api/jobs/tts/upload, engine chatterbox) e baixa o wav.
+- `falar()` manda texto + ref ao arckhevox (/api/jobs/tts/upload, engine chatterbox) e baixa o wav.
 - Todo wav passa pelo `tem_voz()`: o chatterbox já gravou SILÊNCIO e disse "ok" (bug de 2026-07).
 """
 import json, os, re, subprocess, time, urllib.request, uuid
@@ -9,8 +9,8 @@ from pathlib import Path
 
 from .base import RAIZ, cfg, log
 
-VOX = cfg().get('vozes', {}).get('url', 'http://localhost:8010')   # inemavox (TTS local da INEMA)
-# o edge-tts 7.2.7 do venv do inemavox leva 403 da Microsoft (30/11/2026); o uvx usa o mais novo, isolado
+VOX = cfg().get('vozes', {}).get('url', 'http://localhost:8010')   # arckhevox (TTS local da ARCKHÉ AI)
+# o edge-tts 7.2.7 do venv do arckhevox leva 403 da Microsoft (30/11/2026); o uvx usa o mais novo, isolado
 EDGE = ['uvx', '--from', 'edge-tts>=7.4', 'edge-tts']
 REFS_PADRAO = Path(os.path.expanduser('~/projetos/timesmkt3/media/voice-refs'))
 REFS_NOVAS = RAIZ / 'vozes'        # fora do git
@@ -100,7 +100,7 @@ def falar(texto, papel, dest, tentativas=3, ajuste=None):
                 return dur(dest)
             log(f'wav mudo/curto ou longo demais ({dest}, {dur(dest):.1f} s), tentativa {t + 1}')
         except Exception as e:
-            log(f'inemavox falhou ({str(e)[:80]}), tentativa {t + 1}')
+            log(f'arckhevox falhou ({str(e)[:80]}), tentativa {t + 1}')
         time.sleep(5)
     return None
 

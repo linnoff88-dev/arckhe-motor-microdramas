@@ -4,14 +4,14 @@
 - **Tetos:** tempo 8 h · Kling: só com preço mostrado e OK · memória: render com `systemd-run --user --scope -p MemoryMax=8G`
 
 ## Resultado
-Repo `inematds/motor-microdramas` com StoryEngine (memória narrativa em JSON) → SceneEngine → DramaEngine
+Repo `linnoff88-dev/motor-microdramas` com StoryEngine (memória narrativa em JSON) → SceneEngine → DramaEngine
 (render plugável agnes | kling | camera), um piloto de ~5 min em 9:16 cortado em episódios, guia em 3
 idiomas no portal e vídeo explicativo da ferramenta (9:16 no lives3, 16:9 no guia).
 
 ## Ordens do Nei (30/11/2026)
 - "c" → filme de ~5 min E episódios da mesma história
 - "agnes e kling sim" (Kling: mostrar preço antes de gastar, como no microdrama-diario)
-- vozes: inemavox
+- vozes: arckhevox
 - "gera 3 premissas" → ele escolhe
 - repo sim, "publica no portal", vídeo sobre como funciona a ferramenta: lives3 9:16, 16:9 no guia
 
@@ -25,11 +25,11 @@ idiomas no portal e vídeo explicativo da ferramenta (9:16 no lives3, 16:9 no gu
 - [ ] `ffprobe` do filme → 1080x1920, duração 240–360 s, áudio com volume médio > -35 dB; cada wav de voz passa `volumedetect`
 - [ ] episódios em `producao/<id>/episodios/ep*.mp4` ≥ 3, cada um 45–120 s
 - [ ] pensamento × fala: pensamento com filtro de voz + legenda em itálico/cor diferente (folha de contato mostra)
-- [ ] guia: `curl -s -o /dev/null -w '%{http_code}' https://inematds.github.io/motor-microdramas/guia/` → 200 (e /en/ /es/)
+- [ ] guia: `curl -s -o /dev/null -w '%{http_code}' https://linnoff88-dev.github.io/arckhe-motor-microdramas/guia/` → 200 (e /en/ /es/)
 - [ ] vídeo explicativo: link YouTube lives3 (9:16) + 16:9 no guia
 
 **Regressão / Limite**
-- [ ] nada de kie/fal/inemaimg/ElevenLabs no código: `grep -rE 'FAL_KEY|KIE_API|elevenlabs|inemaimg' motor/` → vazio
+- [ ] nada de kie/fal/arckheimg/ElevenLabs no código: `grep -rE 'FAL_KEY|KIE_API|elevenlabs|arckheimg' motor/` → vazio
 - [ ] `.env`, vozes e mídia pesada fora do git: `git ls-files | grep -E '\.(wav|mp4|env)$'` → vazio
 - [ ] Kling só com `--aprovado`
 

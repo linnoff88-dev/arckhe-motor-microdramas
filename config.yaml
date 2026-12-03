@@ -23,7 +23,7 @@ motores:
   imagem: agnes            # agnes (agnes-image-2.1-flash)
   video: camera            # camera (pan/zoom em código, grátis) | agnes (agnes-video-2.5-flash) | kling (CLI oficial, gasta crédito)
   video_chave: agnes       # motor das cenas marcadas como "chave" pelo diretor
-  voz: inemavox            # chatterbox local (localhost:8010)
+  voz: arckhevox            # chatterbox local (localhost:8010)
 
 kling:
   modelo: kling-video-v3_0   # sem som: 6 créditos/s em 720p (medido 30/11/2026)
@@ -31,12 +31,12 @@ kling:
   max_creditos: 320        # teto do lote; kling.py para se passar
 
 vozes:
-  url: http://localhost:8010   # inemavox: gerador de voz local da INEMA (chatterbox, placa NVIDIA). Outro TTS = adaptar motor/vozes.py
+  url: http://localhost:8010   # arckhevox: gerador de voz local da ARCKHÉ AI (chatterbox, placa NVIDIA). Outro TTS = adaptar motor/vozes.py
   # papel de voz -> ref de 10 s (WAV 24 kHz mono). Refs `edge-*` são criadas por `motor.py vozes`
-  # a partir do Edge TTS do inemavox (voz nova, não é a do Nei); as outras vêm de
-  # ~/projetos/timesmkt3/media/voice-refs/. O chatterbox (inemavox) clona o timbre da ref.
+  # a partir do Edge TTS do arckhevox (voz nova, não é a do Nei); as outras vêm de
+  # ~/projetos/timesmkt3/media/voice-refs/. O chatterbox (arckhevox) clona o timbre da ref.
   # Todas as refs saem de `motor.py vozes` (Edge TTS → ref de 10 s), numa instalação nova.
-  # No piloto "patriarca" a narradora e as femininas usaram as refs rachel/bella das máquinas INEMA.
+  # No piloto "patriarca" a narradora e as femininas usaram as refs rachel/bella das máquinas ARCKHÉ AI.
   papeis:
     narradora: edge-thalita
     feminina_1: edge-francisca
@@ -46,7 +46,7 @@ vozes:
     masculina_2: edge-andrew            # firme, confiante
     masculina_3: edge-brian             # jovem, casual
     masculina_4: edge-antonio
-  edge:   # id -> voz Edge + ajuste (cria vozes novas sem API: o Edge roda dentro do inemavox)
+  edge:   # id -> voz Edge + ajuste (cria vozes novas sem API: o Edge roda dentro do arckhevox)
     edge-antonio: {voz: pt-BR-AntonioNeural, pitch: "+0Hz", rate: "+0%"}
     edge-antonio-grave: {voz: pt-BR-AntonioNeural, pitch: "-22Hz", rate: "-8%"}
     edge-andrew: {voz: en-US-AndrewMultilingualNeural, pitch: "-4Hz", rate: "+0%"}
@@ -58,6 +58,6 @@ vozes:
   pensamento_filtro: "aecho=0.8:0.55:45:0.3,highpass=f=160,lowpass=f=6500"   # pensamento soa diferente da fala
 
 trilha:
-  inemavox_dir: ~/projetos/inemavox   # musica_v1.py do inemavox (Freesound); sem ele, o filme sai só com vozes
+  arckhevox_dir: ~/projetos/arckhevox   # musica_v1.py do arckhevox (Freesound); sem ele, o filme sai só com vozes
 
 saida: ~/projetos/output/motor-microdramas

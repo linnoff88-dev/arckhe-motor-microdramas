@@ -202,11 +202,11 @@ class Painel(BaseHTTPRequestHandler):
                 return self._arquivo(HTML, 'text/html; charset=utf-8')
             if partes == ['manifest.webmanifest']:
                 return self._json({'name': 'Estúdio de microdramas', 'short_name': 'Estúdio', 'start_url': '/',
-                                   'display': 'standalone', 'background_color': '#0c0c10', 'theme_color': '#0c0c10',
+                                   'display': 'standalone', 'background_color': '#0a0a14', 'theme_color': '#0a0a14',
                                    'icons': [{'src': '/icone.svg', 'sizes': 'any', 'type': 'image/svg+xml'}]})
             if partes == ['icone.svg']:
                 svg = ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" '
-                       'fill="#0c0c10"/><rect x="18" y="10" width="28" height="44" rx="5" fill="none" stroke="#FACC15" '
+                       'fill="#0a0a14"/><rect x="18" y="10" width="28" height="44" rx="5" fill="none" stroke="#FACC15" '
                        'stroke-width="4"/><path d="M28 24l12 8-12 8z" fill="#FACC15"/></svg>').encode()
                 self.send_response(200); self.send_header('Content-Type', 'image/svg+xml')
                 self.send_header('Content-Length', str(len(svg))); self.end_headers(); self.wfile.write(svg); return

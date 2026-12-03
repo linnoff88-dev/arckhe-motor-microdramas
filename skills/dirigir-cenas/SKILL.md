@@ -11,7 +11,7 @@ Cada fala/pensamento vira UM plano (uma imagem vertical 9:16). Acrescente:
   animação de verdade nas cenas-chave, por isso ele NÃO pode depender de boca falando.
 
 ## Regras do prompt visual (inglês, vai para o Agnes)
-- Comece pelo enquadramento: "vertical 9:16 cinematic close-up of …".
+- Comece pelo enquadramento: "vertical 9:16 carckhetic close-up of …".
 - Diga QUEM está no quadro pelos ids (o motor injeta a aparência fixa de cada um); no máximo 2
   personagens com rosto visível por plano.
 - Ação e expressão concretas ("eyes wide, gripping the bed sheet"), luz e hora.

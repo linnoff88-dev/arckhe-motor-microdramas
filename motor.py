@@ -15,7 +15,7 @@ refeito sozinho. A produção e o render não dependem da sessão da LLM.
                                                           07 filme 9:16 + episódios, uma versão por variante
   python3 motor.py vozes                                  cria as vozes novas (Edge → ref do chatterbox)
   python3 motor.py fichas <hid>                           retratos dos personagens e pranchas dos cenários
-  python3 motor.py trilha <hid> [--busca "..."]           trilha de fundo pelo inemavox
+  python3 motor.py trilha <hid> [--busca "..."]           trilha de fundo pelo arckhevox
   python3 motor.py refazer <hid> --cena N                 refaz uma cena (direção→produção→render)
   python3 motor.py tudo <hid>                             retoma de onde parou (estado.json)
   python3 motor.py status <hid>

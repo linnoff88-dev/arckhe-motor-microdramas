@@ -10,23 +10,23 @@ from .memoria import Memoria
 
 
 def trilha(hid, busca):
-    """Música pelo inemavox (regra do Nei). O musica_v1.py não lê o .env sozinho: quem chama exporta.
+    """Música pelo arckhevox (regra do Nei). O musica_v1.py não lê o .env sozinho: quem chama exporta.
     Sem chave do Pixabay nesta máquina → --prefer freesound."""
     import os
-    INEMAVOX = Path(cfg().get('trilha', {}).get('inemavox_dir', '~/projetos/inemavox')).expanduser()
-    if not (INEMAVOX / 'musica_v1.py').exists():
-        log(f'trilha: {INEMAVOX}/musica_v1.py não existe; ponha um .mp3 em {saida(hid) / "trilha"} ou siga sem trilha', hid)
+    ARCKHÉ AIVOX = Path(cfg().get('trilha', {}).get('arckhevox_dir', '~/projetos/arckhevox')).expanduser()
+    if not (ARCKHÉ AIVOX / 'musica_v1.py').exists():
+        log(f'trilha: {ARCKHÉ AIVOX}/musica_v1.py não existe; ponha um .mp3 em {saida(hid) / "trilha"} ou siga sem trilha', hid)
         return []
     dest = saida(hid) / 'trilha'
     dest.mkdir(exist_ok=True)
     env = dict(os.environ)
-    for linha in (INEMAVOX / '.env').read_text().splitlines():
+    for linha in (ARCKHÉ AIVOX / '.env').read_text().splitlines():
         if '=' in linha and not linha.strip().startswith('#'):
             k, v = linha.split('=', 1)
             env[k.strip()] = v.strip().strip('"').strip("'")
-    r = subprocess.run([str(INEMAVOX / 'venv/bin/python'), 'musica_v1.py', '--query', busca, '--prefer', 'freesound',
+    r = subprocess.run([str(ARCKHÉ AIVOX / 'venv/bin/python'), 'musica_v1.py', '--query', busca, '--prefer', 'freesound',
                         '--min-duration', '60', '--max-duration', '400', '--outdir', str(dest)],
-                       cwd=INEMAVOX, capture_output=True, text=True, timeout=900, env=env)
+                       cwd=ARCKHÉ AIVOX, capture_output=True, text=True, timeout=900, env=env)
     log(f'trilha: {r.stdout.strip().splitlines()[-1] if r.stdout.strip() else r.stderr[-200:]}', hid)
     return sorted(p.name for p in dest.glob('*.mp3'))
 

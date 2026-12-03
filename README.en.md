@@ -1,6 +1,6 @@
 # motor-microdramas
 
-[![Microdrama engine: your vertical short drama, with no actors and no camera](guia/assets/banner-en.jpg)](https://inematds.github.io/motor-microdramas/guia/en/)
+[![Microdrama engine: your vertical short drama, with no actors and no camera](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-motor-microdramas/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -19,7 +19,7 @@ yet. That is why you can redo one scene without breaking the others and grow fro
 
 ## 📖 User guide
 
-**https://inematds.github.io/motor-microdramas/guia/en/**
+**https://linnoff88-dev.github.io/arckhe-motor-microdramas/guia/en/**
 
 🛠️ Build it from scratch: **[PLAYBOOK.md](PLAYBOOK.md) (in Portuguese)** (from an empty folder to the film, with commands, prompts and checks).
 
@@ -27,7 +27,7 @@ yet. That is why you can redo one scene without breaking the others and grow fro
 
 Open Claude Code in a new folder and paste:
 
-> Read the repository https://github.com/inematds/motor-microdramas (the README and AGENTS.md). Then ask me what kind of short drama I want (theme, period, tone) and check what I already have: Claude Code, an Agnes key, a local voice generator, a Kling account. In plain language, tell me what's missing and what it costs. Don't install or spend anything before I say yes. Once I say yes: set up the engine, generate three premises and wait for me to choose; then create the cast and show me the portraits before producing the scenes. For Kling, first show me the number of clips, the credits and my balance, and only generate after my OK.
+> Read the repository https://github.com/linnoff88-dev/arckhe-motor-microdramas (the README and AGENTS.md). Then ask me what kind of short drama I want (theme, period, tone) and check what I already have: Claude Code, an Agnes key, a local voice generator, a Kling account. In plain language, tell me what's missing and what it costs. Don't install or spend anything before I say yes. Once I say yes: set up the engine, generate three premises and wait for me to choose; then create the cast and show me the portraits before producing the scenes. For Kling, first show me the number of clips, the credits and my balance, and only generate after my OK.
 
 The pilot "O Patriarca Pisca" ("The Patriarch Blinks"; 8 min, 4 episodes, Agnes and Kling versions) is in the guide.
 
@@ -54,8 +54,8 @@ The project grew out of the architecture document **[Microdrama engine (PDF)](gu
 | 7 | Directing: each scene becomes shots with framing, movement and visual prompt | `python3 motor.py dirigir <hid>` | 🤖 |
 | 8 | New voices (Edge → chatterbox ref) and reference portraits/sets; check the faces | `python3 motor.py vozes` · `python3 motor.py fichas <hid>` | ⚙️ 🧠 |
 | 9 | Kling price and OK | `python3 motor.py produzir <hid> --video kling --seco` | 🧠 |
-| 10 | Production: images (Agnes), voices (inemavox), animation of key scenes (Agnes and/or Kling) | `python3 motor.py produzir <hid> --video ambos --aprovado "<OK>"` | ⚙️ |
-| 11 | Background music (inemavox) | `python3 motor.py trilha <hid> --busca "suspense piano"` | ⚙️ |
+| 10 | Production: images (Agnes), voices (arckhevox), animation of key scenes (Agnes and/or Kling) | `python3 motor.py produzir <hid> --video ambos --aprovado "<OK>"` | ⚙️ |
+| 11 | Background music (arckhevox) | `python3 motor.py trilha <hid> --busca "suspense piano"` | ⚙️ |
 | 12 | Render: 9:16 film + episodes, one version per engine for comparison | `python3 motor.py renderizar <hid> --variantes camera,agnes,kling` | ⚙️ |
 | 13 | Redo just one scene, if needed | `python3 motor.py refazer <hid> --cena N` | ⚙️ |
 | 14 | Publish (yt-pubx; Spanish goes through the ES channel queue) | `yt-pubx publicar …` | 🧠 |
@@ -76,15 +76,15 @@ A local panel for directing the story shot by shot. It uses only the engines abo
 | 19 | Night queue: versions of the approved shots (or of all of them), animations and notes, one item at a time, progress in the panel | `motor.py estudio <hid> noite` (preview first with `--seco`) | ⚙️ |
 | 20 | Render only the scenes that had a new choice | `motor.py estudio <hid> render` | ⚙️ |
 
-Studio files, in `~/projetos/output/motor-microdramas/<hid>/`: `takes/<shot|line>/` (versions; `img-0.png` and `voz-original.wav` are the ones that already existed) and `estudio.json` (choices, notes, approvals, scenes to render, queue).
-On the INEMA machine, the night queue takes the GPU slot: `~/projetos/wifi/scripts/fila-vaga gpu microdrama-noite -- python3 motor.py estudio <hid> noite`.
+Studio files, in `~/projetos/output/arckhe-motor-microdramas/<hid>/`: `takes/<shot|line>/` (versions; `img-0.png` and `voz-original.wav` are the ones that already existed) and `estudio.json` (choices, notes, approvals, scenes to render, queue).
+On the ARCKHÉ AI machine, the night queue takes the GPU slot: `~/projetos/wifi/scripts/fila-vaga gpu microdrama-noite -- python3 motor.py estudio <hid> noite`.
 
 ## Architecture
 
 ```
 StoryEngine  01 premise → 02 characters → 03 arc → 04 dialogue            (historias/<id>/*.json)
 SceneEngine  05 directing: shots, camera, visual prompt                   (historias/<id>/cenas/)
-DramaEngine  06 images · voices · animation → 07 render → 08 verification (~/projetos/output/motor-microdramas/<id>/)
+DramaEngine  06 images · voices · animation → 07 render → 08 verification (~/projetos/output/arckhe-motor-microdramas/<id>/)
 ```
 
 | Memory (`historias/<id>/`) | Contents |
@@ -100,13 +100,13 @@ DramaEngine  06 images · voices · animation → 07 render → 08 verification 
 
 The engines can be swapped in `config.yaml` without touching the story: image `agnes`; video `camera`
 (code-driven movement over the image, free), `agnes` (agnes-video-2.5-flash, free) or `kling`
-(official CLI via subscription, spends credits); voice `inemavox` (local chatterbox).
+(official CLI via subscription, spends credits); voice `arckhevox` (local chatterbox).
 
 ## Technical installation
 
 Requires Python 3.12 with `pyyaml` and `pytest`, FFmpeg, `uvx`, Claude Code logged in (`claude -p`),
-inemavox (INEMA local TTS, NVIDIA card) at `config.yaml › vozes.url` (default `localhost:8010`), the free Agnes key ([agnes-ai.com/campaign](https://agnes-ai.com/campaign)) in the `AGNES_API_KEY` variable or a `.env` at the root (template: `.env.exemplo`) and, for Kling,
-the `kling` CLI logged in (`kling login`). This version runs in the INEMA environment; adjust the paths for another machine.
+arckhevox (ARCKHÉ AI local TTS, NVIDIA card) at `config.yaml › vozes.url` (default `localhost:8010`), the free Agnes key ([agnes-ai.com/campaign](https://agnes-ai.com/campaign)) in the `AGNES_API_KEY` variable or a `.env` at the root (template: `.env.exemplo`) and, for Kling,
+the `kling` CLI logged in (`kling login`). This version runs in the ARCKHÉ AI environment; adjust the paths for another machine.
 
 ```bash
 python3 -m pytest tests -q          # 14 tests, no network and no GPU
@@ -116,7 +116,7 @@ python3 motor.py premissas --n 3
 ## Roadmap
 
 - 5-min pilot (done) → 15, 30 and 60 min with the same memory.
-- Other languages through the central translator (`inema-traduz`) and the Spanish channel queue.
+- Other languages through the central translator (`arckhe-traduz`) and the Spanish channel queue.
 - Cast with its own LoRA so faces don't vary, even in wide shots.
 - AL4/AL5 autonomy: the engine produces on its own, you verify; retries, post-change quarantine and
   a weekly improvement proposal.

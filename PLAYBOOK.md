@@ -12,7 +12,7 @@ comando; cada passo grava em disco e pode ser refeito sozinho.
 ```
 premissas ─► escolher ─► personagens ─► historia ─► cenas ─► verificar ─┐   🤖 claude -p (assinatura)
                                                                          ▼
-renderizar ◄── produzir (Agnes imagem · inemavox voz · Agnes/Kling vídeo) ◄── dirigir ◄── fichas
+renderizar ◄── produzir (Agnes imagem · arckhevox voz · Agnes/Kling vídeo) ◄── dirigir ◄── fichas
    │
    ├─► filme-<variante>.mp4 (9:16, legenda, trilha, título)
    └─► episodios/<variante>/epNN.mp4 (cortes do mesmo filme)
@@ -26,7 +26,7 @@ renderizar ◄── produzir (Agnes imagem · inemavox voz · Agnes/Kling víde
 | FFmpeg | 6.x | câmera, montagem, legenda |
 | Claude Code logado (`claude -p`) | assinatura | escrever e dirigir (nunca API) |
 | `uvx` (uv) | 0.x | rodar o `edge-tts` novo, isolado |
-| inemavox em `config.yaml › vozes.url` (padrão `localhost:8010`) | engine `chatterbox` | vozes clonadas, local, GPU |
+| arckhevox em `config.yaml › vozes.url` (padrão `localhost:8010`) | engine `chatterbox` | vozes clonadas, local, GPU |
 | Chave grátis do Agnes ([agnes-ai.com/campaign](https://agnes-ai.com/campaign)) em `AGNES_API_KEY` ou `.env` na raiz (`AGNES_API_KEY=<SUA_CHAVE>`, modelo `.env.exemplo`) | agnes-image-2.1-flash, agnes-video-2.5-flash | imagem e animação, grátis |
 | CLI `kling` logada (`kling login`) | kling-video-v3_0 | opcional; gasta crédito |
 
@@ -48,16 +48,16 @@ motor-microdramas/
 │   ├── verificar.py       controle por regra (segredos, mudo, gancho, virada)
 │   ├── diretor.py         SceneEngine: planos de cada cena
 │   ├── provedores.py      Agnes (imagem, vídeo) e Kling (CLI oficial)
-│   ├── vozes.py           refs Edge → chatterbox (inemavox), checagem de wav mudo
+│   ├── vozes.py           refs Edge → chatterbox (arckhevox), checagem de wav mudo
 │   ├── camera.py          movimento de câmera em ffmpeg sobre a imagem
 │   ├── producao.py        fichas, imagens, vozes, animação (fases em paralelo)
 │   ├── render.py          cena → filme → episódios, legenda ASS, trilha
-│   └── pipeline.py        tudo (retomada) e trilha (inemavox)
+│   └── pipeline.py        tudo (retomada) e trilha (arckhevox)
 ├── skills/<10 pastas>/SKILL.md   regras de cada passo; o texto entra no prompt
 ├── historias/<id>/        memória narrativa (vai para o git)
 ├── tests/test_motor.py    5 testes sem rede e sem GPU
 ├── vozes/  logs/          fora do git
-└── ~/projetos/output/motor-microdramas/<id>/   imagens, vozes, clipes, cenas, filme, episódios
+└── ~/projetos/output/arckhe-motor-microdramas/<id>/   imagens, vozes, clipes, cenas, filme, episódios
 ```
 
 ## 4. Passos
@@ -66,8 +66,8 @@ motor-microdramas/
 Objetivo: um lugar para tudo e um arquivo só para trocar motores.
 
 ```bash
-mkdir -p ~/projetos/motor-microdramas/{motor,skills,historias,tests} && cd ~/projetos/motor-microdramas
-git init && git config user.name inematds && git config user.email inematds@gmail.com
+mkdir -p ~/projetos/arckhe-motor-microdramas/{motor,skills,historias,tests} && cd ~/projetos/motor-microdramas
+git init && git config user.name linnoff88-dev && git config user.email linnoff88-dev@gmail.com
 touch motor/__init__.py
 ```
 
@@ -76,7 +76,7 @@ Arquivo `config.yaml`: copie do repo. O que importa:
 ```yaml
 llm: {comando: claude, modelo: opus, timeout_s: 900}
 historia: {duracao_alvo_s: 300, cenas: 14, episodio_alvo_s: 75}
-motores: {imagem: agnes, video: camera, video_chave: agnes, voz: inemavox}
+motores: {imagem: agnes, video: camera, video_chave: agnes, voz: arckhevox}
 kling: {modelo: kling-video-v3_0, resolucao: 720p, max_creditos: 320}
 ```
 
@@ -183,7 +183,7 @@ python3 motor.py trilha piloto --busca "suspense piano"
 python3 motor.py renderizar piloto --variantes camera,agnes,kling
 ```
 
-Conferência: `ffprobe -v error -show_entries stream=width,height -of csv=p=0 ~/projetos/output/motor-microdramas/piloto/filme-agnes.mp4` → `1080,1920`
+Conferência: `ffprobe -v error -show_entries stream=width,height -of csv=p=0 ~/projetos/output/arckhe-motor-microdramas/piloto/filme-agnes.mp4` → `1080,1920`
 
 ### Passo 9 — Os testes ⚙️
 Objetivo: provar segredos, regra do mudo, retomada, refazer uma cena só, episódios pensamento ≠ fala e estado.json com várias threads, sem rede.
@@ -214,7 +214,7 @@ python3 motor.py estudio piloto vozes c01f02 --modos educada,contida
 python3 motor.py estudio piloto noite --seco              # lista o que a fila faria
 ```
 
-Conferência: `ls ~/projetos/output/motor-microdramas/piloto/takes/c01p04/` → `img-0.png img-1.png`; toda fala nova passa
+Conferência: `ls ~/projetos/output/arckhe-motor-microdramas/piloto/takes/c01p04/` → `img-0.png img-1.png`; toda fala nova passa
 pelo `longa_demais()` (o chatterbox já transformou 8 palavras em 18 s de divagação).
 
 ## 5. Agendamento e monitoramento
@@ -243,7 +243,7 @@ Espera de horas (Kling em lote): escreva `CONTINUAR.md` e registre no vigia `con
 | verificar acusa "segredo sem saber" que é revelação na mesma cena | já tratado: vira aviso; confira a ordem das falas |
 | vilão e par romântico com a mesma voz | `personagens()` redistribui; ou edite `voz` em `personagens.json` |
 | `edge-tts` 403 | use `uvx --from 'edge-tts>=7.4' edge-tts` |
-| trilha não baixa (`FREESOUND_API_KEY not set`) | `pipeline.trilha` exporta o `.env` do inemavox e usa `--prefer freesound` |
+| trilha não baixa (`FREESOUND_API_KEY not set`) | `pipeline.trilha` exporta o `.env` do arckhevox e usa `--prefer freesound` |
 | produção lenta (tudo em série) | fases em paralelo no `producao.produzir` |
 
 Registro completo: [FALHAS.md](FALHAS.md).
@@ -253,4 +253,4 @@ Registro completo: [FALHAS.md](FALHAS.md).
 - Outra história: `python3 motor.py premissas --tema "<seu tema>"`.
 - Outro estilo: `visual.estilo` em `config.yaml` (`manhua`, `3d-chines`, `realista`, `3d-estilizado`).
 - Mais longo: aumente `historia.cenas` e `duracao_alvo_s`; a memória segura.
-- Outro idioma: traduzir `cenas.json` pelo `inema-traduz` e refazer só as vozes e o render.
+- Outro idioma: traduzir `cenas.json` pelo `arckhe-traduz` e refazer só as vozes e o render.

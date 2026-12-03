@@ -25,7 +25,7 @@ def _env(caminho, nome):
 
 
 def chave_agnes():
-    """Ordem: variável de ambiente AGNES_API_KEY → .env na raiz do projeto → .env das máquinas INEMA.
+    """Ordem: variável de ambiente AGNES_API_KEY → .env na raiz do projeto → .env das máquinas ARCKHÉ AI.
     Chave grátis em https://agnes-ai.com/campaign. Nunca imprime o valor."""
     v = os.environ.get('AGNES_API_KEY')
     if v:
