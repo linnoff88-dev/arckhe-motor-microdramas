@@ -1,5 +1,4 @@
-<script>
-(function(){
+<script> (function(){
   /* tema: sai do topo e vai para o rodapé */
   var K='motor-microdramas-theme', b=document.body, t=document.getElementById('tema');
   function rot(){ t.textContent = b.classList.contains('light') ? 'Tema escuro' : 'Tema claro'; }
@@ -32,10 +31,7 @@
       setTimeout(fim(falhou),1500);   /* se o navegador não responder, deixa o texto selecionado */
     }else{ falhou(); }
   });
-})();
-</script>
-<script>
-/* Diagramas: um único loop rAF, pausado fora da tela; movimento reduzido = estado final parado. */
+})(); </script> <script> /* Diagramas: um único loop rAF, pausado fora da tela; movimento reduzido = estado final parado. */
 (function(){
   var reduz=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
   var MOVE=650, PAUSA_FIM=1600;
@@ -69,5 +65,4 @@
     diags.forEach(function(d){if(!d.vis||!d.play)return;algum=true;d.t+=dt;if(d.t>=d.total){d.t=0}desenha(d,d.t)});
     if(algum)requestAnimationFrame(loop);else rodando=false}
   kick();
-})();
-</script>
+})(); </script> 

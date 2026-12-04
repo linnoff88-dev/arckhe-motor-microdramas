@@ -1,85 +1,4 @@
-<!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Estúdio de microdramas</title>
-<link rel="manifest" href="/">
-<link rel="icon" href="/">
-<meta name="theme-color" content="#0a0a14">
-<style>
-:root{--bg:#0a0a14;--bg2:#14141f;--card:#1a1a2e;--line:#26263a;--txt:#e8e6e0;--mut:#9a97a8;--amb:#6C67BD;--ok:#10B981;--err:#EF4444}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--txt);font:15px/1.45 Inter,system-ui,sans-serif}
-h1,h2,h3{font-family:Sora,Inter,system-ui,sans-serif;margin:0}
-button{font:inherit;cursor:pointer;border-radius:10px;border:1px solid var(--line);background:var(--bg2);color:var(--txt);padding:6px 12px}
-button.pri{background:var(--amb);color:#0a0a14;border-color:var(--amb);font-weight:700}
-button:disabled{opacity:.45;cursor:default}
-select,textarea{font:inherit;background:var(--bg);color:var(--txt);border:1px solid var(--line);border-radius:8px;padding:6px}
-header{position:sticky;top:0;z-index:5;display:flex;gap:16px;align-items:center;flex-wrap:wrap;padding:12px 20px;background:var(--bg2);border-bottom:1px solid var(--line)}
-header h1{font-size:18px}header h1 b{color:var(--amb)}
-.chip{font-size:13px;color:var(--mut);border:1px solid var(--line);border-radius:999px;padding:3px 10px}
-.chip.on{color:var(--amb);border-color:var(--amb)}
-.wrap{display:grid;grid-template-columns:240px 1fr;min-height:calc(100vh - 58px)}
-nav{border-right:1px solid var(--line);padding:14px}
-nav a{display:block;padding:8px 10px;border-radius:8px;color:var(--txt);text-decoration:none;margin-bottom:4px}
-nav a.on{background:var(--card);outline:1px solid var(--amb)}
-nav small{display:block;color:var(--mut);font-size:12px}
-main{padding:18px 22px;min-width:0}
-.abas{display:flex;gap:6px;margin:14px 0}
-.abas button.on{border-color:var(--amb);color:var(--amb)}
-.acoes{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 18px}
-.ep{margin:22px 0 8px;color:var(--amb);font-size:14px;letter-spacing:.06em;text-transform:uppercase}
-.cena{background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:14px;margin-bottom:14px}
-.cena .cab{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;margin-bottom:10px}
-.cena .cab span{color:var(--mut);font-size:13px}
-.suja{color:var(--amb)!important}
-.planos{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
-.plano{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px;display:flex;flex-direction:column;gap:8px}
-.plano.aprovado{border-color:var(--ok)}
-.plano .tit{display:flex;justify-content:space-between;gap:8px;font-size:13px;color:var(--mut)}
-.plano .tit span{text-align:right}
-.plano .tit b{color:var(--txt)}
-.foto{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:8px;background:#000}
-.takes{display:flex;gap:6px;flex-wrap:wrap}
-.takes img,.takes video{width:52px;aspect-ratio:9/16;object-fit:cover;border-radius:6px;border:2px solid transparent;cursor:pointer;background:#000}
-.takes .esc{border-color:var(--amb)}
-.fala{font-size:14px;border-top:1px solid var(--line);padding-top:8px}
-.fala q{display:block;margin-bottom:6px}
-.fala .pensa{color:var(--amb);font-style:italic}
-audio{width:100%;height:32px}
-.tom{display:flex;gap:6px;align-items:center;font-size:13px;margin-top:4px}
-.tom audio{flex:1}
-textarea{width:100%;min-height:44px;resize:vertical;font-size:13px}
-.nota-aberta{border-color:var(--amb)}
-.linha{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
-.elenco{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:12px}
-.elenco figure{margin:0;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:8px}
-.elenco img{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:8px}
-figcaption{font-size:13px;color:var(--mut);margin-top:6px}figcaption b{color:var(--txt);display:block}
-.filmes{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px}
-.filmes video{width:100%;aspect-ratio:9/16;background:#000;border-radius:10px}
-.barra{height:8px;background:var(--line);border-radius:99px;overflow:hidden;margin:8px 0}
-.barra i{display:block;height:100%;background:var(--amb)}
-#aviso{position:fixed;bottom:16px;right:16px;max-width:420px;background:var(--card);border:1px solid var(--amb);border-radius:12px;padding:10px 14px;display:none}
-.vazio{color:var(--mut);padding:30px 0}
-@media (max-width:760px){.wrap{grid-template-columns:1fr}nav{border-right:0;border-bottom:1px solid var(--line)}}
-</style>
-</head>
-<body>
-<header>
-  <h1>Estúdio de <b>microdramas</b></h1>
-  <span class="chip" id="gpu">placa: …</span>
-  <span class="chip" id="mem">memória: …</span>
-  <span class="chip" id="tarefa">nenhuma tarefa</span>
-</header>
-<div class="wrap">
-  <nav id="lista"></nav>
-  <main id="main"><p class="vazio">Escolha uma história.</p></main>
-</div>
-<div id="aviso"></div>
-<script>
-const $ = s => document.querySelector(s);
+<!DOCTYPE html> <html lang="pt-BR"> <head> <meta charset="utf-8"> <meta name="viewport" content="width=device-width,initial-scale=1"> <title>Estúdio de microdramas</title> <link rel="manifest" href="/"> <link rel="icon" href="/"> <meta name="theme-color" content="#0a0a14"> <style>:root{--bg:#0a0a14;--bg2:#14141f;--card:#1a1a2e;--line:#26263a;--txt:#e8e6e0;--mut:#9a97a8;--amb:#6C67BD;--ok:#10B981;--err:#EF4444}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--txt);font:15px/1.45 Inter,system-ui,sans-serif}h1,h2,h3{font-family:Sora,Inter,system-ui,sans-serif;margin:0}button{font:inherit;cursor:pointer;border-radius:10px;border:1px solid var(--line);background:var(--bg2);color:var(--txt);padding:6px 12px}button.pri{background:var(--amb);color:#0a0a14;border-color:var(--amb);font-weight:700}button:disabled{opacity:.45;cursor:default}select,textarea{font:inherit;background:var(--bg);color:var(--txt);border:1px solid var(--line);border-radius:8px;padding:6px}header{position:sticky;top:0;z-index:5;display:flex;gap:16px;align-items:center;flex-wrap:wrap;padding:12px 20px;background:var(--bg2);border-bottom:1px solid var(--line)}header h1{font-size:18px}header h1 b{color:var(--amb)}.chip{font-size:13px;color:var(--mut);border:1px solid var(--line);border-radius:999px;padding:3px 10px}.chip.on{color:var(--amb);border-color:var(--amb)}.wrap{display:grid;grid-template-columns:240px 1fr;min-height:calc(100vh - 58px)}nav{border-right:1px solid var(--line);padding:14px}nav a{display:block;padding:8px 10px;border-radius:8px;color:var(--txt);text-decoration:none;margin-bottom:4px}nav a.on{background:var(--card);outline:1px solid var(--amb)}nav small{display:block;color:var(--mut);font-size:12px}main{padding:18px 22px;min-width:0}.abas{display:flex;gap:6px;margin:14px 0}.abas button.on{border-color:var(--amb);color:var(--amb)}.acoes{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 18px}.ep{margin:22px 0 8px;color:var(--amb);font-size:14px;letter-spacing:.06em;text-transform:uppercase}.cena{background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:14px;margin-bottom:14px}.cena .cab{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;margin-bottom:10px}.cena .cab span{color:var(--mut);font-size:13px}.suja{color:var(--amb)!important}.planos{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}.plano{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px;display:flex;flex-direction:column;gap:8px}.plano.aprovado{border-color:var(--ok)}.plano .tit{display:flex;justify-content:space-between;gap:8px;font-size:13px;color:var(--mut)}.plano .tit span{text-align:right}.plano .tit b{color:var(--txt)}.foto{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:8px;background:#000}.takes{display:flex;gap:6px;flex-wrap:wrap}.takes img,.takes video{width:52px;aspect-ratio:9/16;object-fit:cover;border-radius:6px;border:2px solid transparent;cursor:pointer;background:#000}.takes .esc{border-color:var(--amb)}.fala{font-size:14px;border-top:1px solid var(--line);padding-top:8px}.fala q{display:block;margin-bottom:6px}.fala .pensa{color:var(--amb);font-style:italic}audio{width:100%;height:32px}.tom{display:flex;gap:6px;align-items:center;font-size:13px;margin-top:4px}.tom audio{flex:1}textarea{width:100%;min-height:44px;resize:vertical;font-size:13px}.nota-aberta{border-color:var(--amb)}.linha{display:flex;gap:6px;flex-wrap:wrap;align-items:center}.elenco{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:12px}.elenco figure{margin:0;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:8px}.elenco img{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:8px}figcaption{font-size:13px;color:var(--mut);margin-top:6px}figcaption b{color:var(--txt);display:block}.filmes{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px}.filmes video{width:100%;aspect-ratio:9/16;background:#000;border-radius:10px}.barra{height:8px;background:var(--line);border-radius:99px;overflow:hidden;margin:8px 0}.barra i{display:block;height:100%;background:var(--amb)}#aviso{position:fixed;bottom:16px;right:16px;max-width:420px;background:var(--card);border:1px solid var(--amb);border-radius:12px;padding:10px 14px;display:none}.vazio{color:var(--mut);padding:30px 0}@media (max-width:760px){.wrap{grid-template-columns:1fr}nav{border-right:0;border-bottom:1px solid var(--line)}}</style> </head> <body> <header> <h1>Estúdio de <b>microdramas</b></h1> <span class="chip" id="gpu">placa: …</span> <span class="chip" id="mem">memória: …</span> <span class="chip" id="tarefa">nenhuma tarefa</span> </header> <div class="wrap"> <nav id="lista"></nav> <main id="main"><p class="vazio">Escolha uma história.</p></main> </div> <div id="aviso"></div> <script> const $ = s => document.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let H = null, hid = null, aba = 'planos', rodando = false, nomes = {};
 
@@ -187,7 +106,4 @@ async function maquina(){
 }
 window.addEventListener('hashchange', ()=>{ hid = decodeURIComponent(location.hash.slice(1)); lista(); carrega(); });
 hid = decodeURIComponent(location.hash.slice(1)) || null;
-lista().then(carrega); maquina(); setInterval(maquina, 4000);
-</script>
-</body>
-</html>
+lista().then(carrega); maquina(); setInterval(maquina, 4000); </script> </body> </html> 
