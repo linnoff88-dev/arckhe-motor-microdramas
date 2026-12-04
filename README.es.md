@@ -1,6 +1,6 @@
 # motor-microdramas
 
-[![Motor de microdramas: tu telenovela vertical, sin actores y sin cámara](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-motor-microdramas/guia/es/)
+[![Motor de microdramas: tu telenovela vertical, sin actores y sin cámara](https://linnoff88-dev.github.io/arckhe-motor-microdramas/guia/)](https://linnoff88-dev.github.io/arckhe-motor-microdramas/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 

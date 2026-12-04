@@ -1,6 +1,6 @@
 # motor-microdramas
 
-[![Microdrama engine: your vertical short drama, with no actors and no camera](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-motor-microdramas/guia/en/)
+[![Microdrama engine: your vertical short drama, with no actors and no camera](https://linnoff88-dev.github.io/arckhe-motor-microdramas/guia/)](https://linnoff88-dev.github.io/arckhe-motor-microdramas/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
