@@ -1,4 +1,35 @@
-<script> (function(){
+<script> (function () {
+    try {
+      var html = document.documentElement;
+      var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+      var p = clone(DEF);
+      function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
+      try {
+        var raw = localStorage.getItem('arckhe.prefs');
+        if (raw) {
+          var parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === 'object') {
+            for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k];
+          }
+        }
+      } catch (e) { p = clone(DEF); }
+      var THEMES = { 'papel': { attr: 'papel', cs: 'light' }, 'sepia': { attr: 'sepia', cs: 'light' }, 'escuro': { attr: 'escuro', cs: 'dark' }, 'dark': { attr: 'escuro', cs: 'dark' } };
+      var t = THEMES[p.theme] || THEMES['papel'];
+      html.setAttribute('data-theme', t.attr);
+      html.style.colorScheme = t.cs;
+      var font = (p.font === 'sans' || p.font === 'hyperlegible') ? p.font : 'serif';
+      html.setAttribute('data-font', font);
+      var s = html.style;
+      var scale = (+p.fontScale || 100);
+      s.setProperty('--fontscale', scale + '%');
+      html.setAttribute('data-fontscale', String(scale));
+      var lw = (+p.lineWidth || 66);
+      s.setProperty('--measure', lw + 'ch');
+      html.setAttribute('data-line-width', lw <= 62 ? 'estreito' : (lw >= 70 ? 'largo' : 'medio'));
+    } catch (err) {
+      try { document.documentElement.setAttribute('data-theme', 'papel'); document.documentElement.style.colorScheme = 'light'; } catch (e) {}
+    }
+  })(); </script><script> (function(){
   /* tema: sai do topo e vai para o rodapé */
   var K='motor-microdramas-theme', b=document.body, t=document.getElementById('tema');
   function rot(){ t.textContent = b.classList.contains('light') ? 'Tema escuro' : 'Tema claro'; }
@@ -65,4 +96,4 @@
     diags.forEach(function(d){if(!d.vis||!d.play)return;algum=true;d.t+=dt;if(d.t>=d.total){d.t=0}desenha(d,d.t)});
     if(algum)requestAnimationFrame(loop);else rodando=false}
   kick();
-})(); </script> 
+})(); </script><div class="rc-panel" role="region" aria-label="Ajustes de leitura" translate="no"><div class="rc-group" role="group" aria-label="Tema"><button type="button" class="rc-btn" data-arckhe-set-theme="papel">Papel</button><button type="button" class="rc-btn" data-arckhe-set-theme="sepia">Sepia</button><button type="button" class="rc-btn" data-arckhe-set-theme="escuro">Escuro</button></div> <div class="rc-group" role="group" aria-label="Fonte"><button type="button" class="rc-btn" data-arckhe-set-font="serif">Serif</button><button type="button" class="rc-btn" data-arckhe-set-font="sans">Sans</button><button type="button" class="rc-btn" data-arckhe-set-font="hyperlegible" title="Atkinson Hyperlegible — legibilidade máxima">Aa↹</button></div> <div class="rc-group" role="group" aria-label="Tamanho do texto"><button type="button" class="rc-btn" data-arckhe-set-fontscale="100">A</button><button type="button" class="rc-btn" data-arckhe-set-fontscale="112">A+</button><button type="button" class="rc-btn" data-arckhe-set-fontscale="125">A++</button></div> <div class="rc-group" role="group" aria-label="Largura da linha"><button type="button" class="rc-btn" data-arckhe-set-linewidth="62">Estreito</button><button type="button" class="rc-btn" data-arckhe-set-linewidth="66">Medio</button><button type="button" class="rc-btn" data-arckhe-set-linewidth="70">Largo</button></div></div> 

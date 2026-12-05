@@ -14,10 +14,10 @@ from .memoria import Memoria
 
 ESTILOS = {
     'manhua': 'manhua-style digital illustration, semi-realistic webcomic look, soft cel shading, '
-              'carckhetic lighting, rich colors, detailed background',
-    '3d-chines': 'stylized 3D animated film look, carckhetic lighting, expressive faces, soft global illumination',
-    'realista': 'photorealistic carckhetic still, 35mm film look, natural skin texture, shallow depth of field',
-    '3d-estilizado': 'stylized 3D render, clean shapes, soft lighting, toy-like but carckhetic',
+              'cinematic lighting, rich colors, detailed background',
+    '3d-chines': 'stylized 3D animated film look, cinematic lighting, expressive faces, soft global illumination',
+    'realista': 'photorealistic cinematic still, 35mm film look, natural skin texture, shallow depth of field',
+    '3d-estilizado': 'stylized 3D render, clean shapes, soft lighting, toy-like but cinematic',
 }
 FIM = 'No text, no letters, no captions, no speech bubbles, no watermark.'
 

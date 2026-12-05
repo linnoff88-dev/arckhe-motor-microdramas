@@ -13,7 +13,7 @@
       ],
       "enquadramento": "plano aberto",
       "movimento": "push-in",
-      "prompt": "vertical 9:16 carckhetic wide shot of the patriarch's bedroom at 3 a.m., aurelio lying perfectly still in the hospital bed, heart monitor glowing soft green, sheer curtains stirring at the tall window over the dark Atlantic, a single warm lamp casting long shadows, quiet and secretive mood",
+      "prompt": "vertical 9:16 cinematic wide shot of the patriarch's bedroom at 3 a.m., aurelio lying perfectly still in the hospital bed, heart monitor glowing soft green, sheer curtains stirring at the tall window over the dark Atlantic, a single warm lamp casting long shadows, quiet and secretive mood",
       "movimento_video": null,
       "duracao_min_s": 3
     },
@@ -27,7 +27,7 @@
       ],
       "enquadramento": "plano médio",
       "movimento": "static-breath",
-      "prompt": "vertical 9:16 carckhetic medium shot of jessica leaning over the bed toward aurelio, whispering with a tender smile, counting on her fingers, warm lamp light on her face, aurelio motionless on the pillow with eyes open, night",
+      "prompt": "vertical 9:16 cinematic medium shot of jessica leaning over the bed toward aurelio, whispering with a tender smile, counting on her fingers, warm lamp light on her face, aurelio motionless on the pillow with eyes open, night",
       "movimento_video": null,
       "duracao_min_s": 3
     },
@@ -40,7 +40,7 @@
       ],
       "enquadramento": "plano médio contra-luz",
       "movimento": "push-in",
-      "prompt": "vertical 9:16 carckhetic medium shot of caio standing in the bedroom doorway, travel backpack on one shoulder, half his face in shadow, cold suspicious stare, dim hallway light behind him, night",
+      "prompt": "vertical 9:16 cinematic medium shot of caio standing in the bedroom doorway, travel backpack on one shoulder, half his face in shadow, cold suspicious stare, dim hallway light behind him, night",
       "movimento_video": null,
       "duracao_min_s": 3
     },
@@ -54,7 +54,7 @@
       ],
       "enquadramento": "over-shoulder",
       "movimento": "shake",
-      "prompt": "vertical 9:16 carckhetic over-the-shoulder shot from behind caio toward jessica, who has spun around startled and planted herself between him and the hospital bed, arms slightly spread, frightened but firm expression, lamp light behind her",
+      "prompt": "vertical 9:16 cinematic over-the-shoulder shot from behind caio toward jessica, who has spun around startled and planted herself between him and the hospital bed, arms slightly spread, frightened but firm expression, lamp light behind her",
       "movimento_video": null,
       "duracao_min_s": 3
     },
@@ -67,7 +67,7 @@
       ],
       "enquadramento": "close-up",
       "movimento": "push-in",
-      "prompt": "vertical 9:16 carckhetic close-up of caio stepping forward, accusing glare, his hand snapping an antique pocket watch open and shut in the foreground, warm lamp light cutting across his face",
+      "prompt": "vertical 9:16 cinematic close-up of caio stepping forward, accusing glare, his hand snapping an antique pocket watch open and shut in the foreground, warm lamp light cutting across his face",
       "movimento_video": null,
       "duracao_min_s": 3
     },
@@ -80,7 +80,7 @@
       ],
       "enquadramento": "detalhe",
       "movimento": "push-in",
-      "prompt": "vertical 9:16 carckhetic extreme close-up detail of aurelio's blue-grey eyes, a single slow deliberate blink, the rest of his face completely still on the white pillow, soft green monitor glow on his skin",
+      "prompt": "vertical 9:16 cinematic extreme close-up detail of aurelio's blue-grey eyes, a single slow deliberate blink, the rest of his face completely still on the white pillow, soft green monitor glow on his skin",
       "movimento_video": null,
       "duracao_min_s": 3
     },
@@ -94,7 +94,7 @@
       ],
       "enquadramento": "close-up com fundo",
       "movimento": "static-breath",
-      "prompt": "vertical 9:16 carckhetic close-up of aurelio's frozen face on the pillow, eyes glinting with mischief and pride, in the soft-focus background caio staring down jessica, warm lamp light, night",
+      "prompt": "vertical 9:16 cinematic close-up of aurelio's frozen face on the pillow, eyes glinting with mischief and pride, in the soft-focus background caio staring down jessica, warm lamp light, night",
       "movimento_video": null,
       "duracao_min_s": 3
     },
@@ -108,7 +108,7 @@
       ],
       "enquadramento": "plano médio",
       "movimento": "pan-right",
-      "prompt": "vertical 9:16 carckhetic medium shot of aurelio blinking in long urgent blinks, eyes pleading, while jessica beside the bed counts on her fingers but glances sideways out of frame, distracted, tension in the lamp-lit room",
+      "prompt": "vertical 9:16 cinematic medium shot of aurelio blinking in long urgent blinks, eyes pleading, while jessica beside the bed counts on her fingers but glances sideways out of frame, distracted, tension in the lamp-lit room",
       "movimento_video": null,
       "duracao_min_s": 3
     },
@@ -121,7 +121,7 @@
       ],
       "enquadramento": "close-up",
       "movimento": "pull-out",
-      "prompt": "vertical 9:16 carckhetic close-up of jessica smoothing the white bed sheet with nervous hands, eyes fixed off-screen toward the doorway, forced polite smile, pen stuck in her hair bun, warm lamp light",
+      "prompt": "vertical 9:16 cinematic close-up of jessica smoothing the white bed sheet with nervous hands, eyes fixed off-screen toward the doorway, forced polite smile, pen stuck in her hair bun, warm lamp light",
       "movimento_video": null,
       "duracao_min_s": 3
     },
@@ -135,7 +135,7 @@
       ],
       "enquadramento": "plano médio",
       "movimento": "push-in",
-      "prompt": "vertical 9:16 carckhetic medium shot, caio in the foreground snapping his antique pocket watch shut, suspicious and intrigued narrowed eyes, behind him aurelio in the hospital bed closing his eyes in frustration, green monitor glow and lamp light, night",
+      "prompt": "vertical 9:16 cinematic medium shot, caio in the foreground snapping his antique pocket watch shut, suspicious and intrigued narrowed eyes, behind him aurelio in the hospital bed closing his eyes in frustration, green monitor glow and lamp light, night",
       "movimento_video": "Slow push-in as caio's hand snaps the pocket watch closed and his eyes narrow, while in the background aurelio slowly shuts his eyes and the sheer curtain drifts in the night breeze.",
       "duracao_min_s": 4
     }

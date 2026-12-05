@@ -31,7 +31,7 @@ def _dirigir_uma(m, cena, anterior_local, arco_b):
             planos.append({'id': f'c{n:02d}x{i:02d}', 'tipo': f['tipo'], 'fala': i,
                            'personagens': [f['personagem']] if f.get('personagem') else [],
                            'enquadramento': 'close-up', 'movimento': 'static-breath',
-                           'prompt': f'vertical 9:16 carckhetic close-up, {f.get("emocao", "")} expression'})
+                           'prompt': f'vertical 9:16 cinematic close-up, {f.get("emocao", "")} expression'})
     ordem = lambda p: (p['fala'] if p.get('fala') is not None else (-1 if p['tipo'] == 'estabelecimento' else 999))
     planos.sort(key=ordem)
     if arco_b.get('chave'):

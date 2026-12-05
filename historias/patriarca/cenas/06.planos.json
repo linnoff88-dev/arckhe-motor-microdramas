@@ -11,7 +11,7 @@
       "personagens": [],
       "enquadramento": "plano aberto",
       "movimento": "pull-out",
-      "prompt": "vertical 9:16 carckhetic wide shot of the opulent dining room of a modern Brazilian mansion, long glossy marble table, huge crystal chandelier, a giant wall-mounted TV glowing blue at the end of the room, a uniformed police officer standing with arms crossed near the glass doors to a palm garden, cold elegant evening lighting, tense silence, no text, no speech bubbles",
+      "prompt": "vertical 9:16 cinematic wide shot of the opulent dining room of a modern Brazilian mansion, long glossy marble table, huge crystal chandelier, a giant wall-mounted TV glowing blue at the end of the room, a uniformed police officer standing with arms crossed near the glass doors to a palm garden, cold elegant evening lighting, tense silence, no text, no speech bubbles",
       "movimento_video": null,
       "duracao_min_s": 3
     },
@@ -24,7 +24,7 @@
       ],
       "enquadramento": "plano médio",
       "movimento": "push-in",
-      "prompt": "vertical 9:16 carckhetic medium shot of caio, silent with eyes lowered, holding his phone up toward a giant wall TV as the screen-mirroring connects, a uniformed police officer with arms crossed blurred in the background, crystal chandelier reflections on the marble table, cold blue light from the TV on his face, no text, no speech bubbles",
+      "prompt": "vertical 9:16 cinematic medium shot of caio, silent with eyes lowered, holding his phone up toward a giant wall TV as the screen-mirroring connects, a uniformed police officer with arms crossed blurred in the background, crystal chandelier reflections on the marble table, cold blue light from the TV on his face, no text, no speech bubbles",
       "movimento_video": null,
       "duracao_min_s": 3
     },
@@ -37,7 +37,7 @@
       ],
       "enquadramento": "over-shoulder",
       "movimento": "push-in",
-      "prompt": "vertical 9:16 carckhetic over-the-shoulder shot from behind vera toward a giant TV showing grainy high-angle security footage of a man in a suit slipping a diamond ring into a woman's handbag in a bedroom, vera in the foreground pulling her oversized sunglasses off her head, mouth wide open in shock, cold dining room light, no text, no speech bubbles",
+      "prompt": "vertical 9:16 cinematic over-the-shoulder shot from behind vera toward a giant TV showing grainy high-angle security footage of a man in a suit slipping a diamond ring into a woman's handbag in a bedroom, vera in the foreground pulling her oversized sunglasses off her head, mouth wide open in shock, cold dining room light, no text, no speech bubbles",
       "movimento_video": null,
       "duracao_min_s": 3
     },
@@ -50,7 +50,7 @@
       ],
       "enquadramento": "close-up",
       "movimento": "static-breath",
-      "prompt": "vertical 9:16 carckhetic close-up of rodrigo forcing a polite smile toward someone off-screen, the smile not reaching his eyes, a single bead of sweat sliding down his temple, blue TV glow on one side of his face, crystal chandelier bokeh behind, no text, no speech bubbles",
+      "prompt": "vertical 9:16 cinematic close-up of rodrigo forcing a polite smile toward someone off-screen, the smile not reaching his eyes, a single bead of sweat sliding down his temple, blue TV glow on one side of his face, crystal chandelier bokeh behind, no text, no speech bubbles",
       "movimento_video": null,
       "duracao_min_s": 3
     },
@@ -63,7 +63,7 @@
       ],
       "enquadramento": "plano médio",
       "movimento": "shake",
-      "prompt": "vertical 9:16 carckhetic medium shot of vera red-faced with humiliation, fanning herself furiously with her hand fan, glaring sideways, a uniformed police officer in the background writing in a small notepad, marble table and crystal glasses in the foreground, cold elegant lighting, no text, no speech bubbles",
+      "prompt": "vertical 9:16 cinematic medium shot of vera red-faced with humiliation, fanning herself furiously with her hand fan, glaring sideways, a uniformed police officer in the background writing in a small notepad, marble table and crystal glasses in the foreground, cold elegant lighting, no text, no speech bubbles",
       "movimento_video": null,
       "duracao_min_s": 3
     },
@@ -77,7 +77,7 @@
       ],
       "enquadramento": "plano médio",
       "movimento": "pan-right",
-      "prompt": "vertical 9:16 carckhetic medium two-shot, rodrigo extending his hand toward jessica with a magnanimous politician-like gesture, chin raised, jessica standing stiffly across the marble table, the chandelier hanging above them, cold elegant lighting, no text, no speech bubbles",
+      "prompt": "vertical 9:16 cinematic medium two-shot, rodrigo extending his hand toward jessica with a magnanimous politician-like gesture, chin raised, jessica standing stiffly across the marble table, the chandelier hanging above them, cold elegant lighting, no text, no speech bubbles",
       "movimento_video": null,
       "duracao_min_s": 3
     },
@@ -91,7 +91,7 @@
       ],
       "enquadramento": "plano médio",
       "movimento": "static-breath",
-      "prompt": "vertical 9:16 carckhetic medium shot of jessica smiling politely with restrained irony, adjusting the pen stuck in her hair bun, behind her over her shoulder caio half-hiding a small crooked smile, warm-cold contrast lighting from the chandelier and TV, no text, no speech bubbles",
+      "prompt": "vertical 9:16 cinematic medium shot of jessica smiling politely with restrained irony, adjusting the pen stuck in her hair bun, behind her over her shoulder caio half-hiding a small crooked smile, warm-cold contrast lighting from the chandelier and TV, no text, no speech bubbles",
       "movimento_video": null,
       "duracao_min_s": 3
     },
@@ -104,7 +104,7 @@
       ],
       "enquadramento": "detalhe",
       "movimento": "push-in",
-      "prompt": "vertical 9:16 carckhetic extreme close-up detail of rodrigo's hand slowly twisting the wedding ring on his finger, in the blurred background a giant TV frozen on a grainy security-camera frame, cold blue menacing light, shallow depth of field, no text, no speech bubbles",
+      "prompt": "vertical 9:16 cinematic extreme close-up detail of rodrigo's hand slowly twisting the wedding ring on his finger, in the blurred background a giant TV frozen on a grainy security-camera frame, cold blue menacing light, shallow depth of field, no text, no speech bubbles",
       "movimento_video": null,
       "duracao_min_s": 3
     },
@@ -118,7 +118,7 @@
       ],
       "enquadramento": "close-up",
       "movimento": "pull-out",
-      "prompt": "vertical 9:16 carckhetic close-up of jessica's polite smile freezing on her face, eyes going still with dread, in the foreground caio's hands snapping shut his grandfather's antique pocket watch, caio's gaze turned toward a grand staircase in the background, cold dining room light, chandelier glints, no text, no speech bubbles",
+      "prompt": "vertical 9:16 cinematic close-up of jessica's polite smile freezing on her face, eyes going still with dread, in the foreground caio's hands snapping shut his grandfather's antique pocket watch, caio's gaze turned toward a grand staircase in the background, cold dining room light, chandelier glints, no text, no speech bubbles",
       "movimento_video": "Slow pull-out as Jessica's smile slowly stiffens and fades, Caio's hands snap the pocket watch shut with a sharp click, then his head turns toward the staircase while the chandelier light flickers faintly.",
       "duracao_min_s": 4,
       "animar": true

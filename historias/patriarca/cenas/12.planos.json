@@ -11,7 +11,7 @@
       "personagens": [],
       "enquadramento": "plano aberto",
       "movimento": "pan-right",
-      "prompt": "vertical 9:16 carckhetic wide shot of a small cramped service kitchen behind a mansion at night, worn white tiles, old steel sink, plastic chairs around a tiny table, a single fluorescent tube light buzzing overhead, an aluminum coffee pot steaming on a gas stove, narrow window with iron bars showing dark sky, humble and warm atmosphere, no people, no text",
+      "prompt": "vertical 9:16 cinematic wide shot of a small cramped service kitchen behind a mansion at night, worn white tiles, old steel sink, plastic chairs around a tiny table, a single fluorescent tube light buzzing overhead, an aluminum coffee pot steaming on a gas stove, narrow window with iron bars showing dark sky, humble and warm atmosphere, no people, no text",
       "movimento_video": null,
       "duracao_min_s": 3
     },
@@ -24,7 +24,7 @@
       ],
       "enquadramento": "plano médio",
       "movimento": "static-breath",
-      "prompt": "vertical 9:16 carckhetic medium shot of caio awkwardly settling onto a tiny plastic chair that is too small for him, knees raised, holding a dented aluminum coffee cup with both hands, embarrassed amused half-smile, warm-cold fluorescent light, tiled wall behind, night",
+      "prompt": "vertical 9:16 cinematic medium shot of caio awkwardly settling onto a tiny plastic chair that is too small for him, knees raised, holding a dented aluminum coffee cup with both hands, embarrassed amused half-smile, warm-cold fluorescent light, tiled wall behind, night",
       "movimento_video": null,
       "duracao_min_s": 3
     },
@@ -37,7 +37,7 @@
       ],
       "enquadramento": "plano médio",
       "movimento": "push-in",
-      "prompt": "vertical 9:16 carckhetic medium shot of jessica standing by the gas stove pouring coffee from an aluminum pot, steam rising, teasing playful smile, eyebrow raised, pen stuck in her hair bun, soft fluorescent light, cramped kitchen at night",
+      "prompt": "vertical 9:16 cinematic medium shot of jessica standing by the gas stove pouring coffee from an aluminum pot, steam rising, teasing playful smile, eyebrow raised, pen stuck in her hair bun, soft fluorescent light, cramped kitchen at night",
       "movimento_video": null,
       "duracao_min_s": 3
     },
@@ -51,7 +51,7 @@
       ],
       "enquadramento": "plano médio a dois",
       "movimento": "static-breath",
-      "prompt": "vertical 9:16 carckhetic medium two-shot of caio and jessica sitting close at a tiny kitchen table, both laughing quietly with hands near their mouths, knees almost touching under the table, two aluminum cups between them, intimate warm glow under a single fluorescent tube, night",
+      "prompt": "vertical 9:16 cinematic medium two-shot of caio and jessica sitting close at a tiny kitchen table, both laughing quietly with hands near their mouths, knees almost touching under the table, two aluminum cups between them, intimate warm glow under a single fluorescent tube, night",
       "movimento_video": null,
       "duracao_min_s": 3
     },
@@ -65,7 +65,7 @@
       ],
       "enquadramento": "over-shoulder",
       "movimento": "pull-out",
-      "prompt": "vertical 9:16 carckhetic over-the-shoulder shot from behind caio seated at the small table, his smile fading, looking toward the doorway where rodrigo stands in a grey suit, polite cold smile that does not reach his eyes, harsh fluorescent light falling on rodrigo, dark hallway behind him, tension",
+      "prompt": "vertical 9:16 cinematic over-the-shoulder shot from behind caio seated at the small table, his smile fading, looking toward the doorway where rodrigo stands in a grey suit, polite cold smile that does not reach his eyes, harsh fluorescent light falling on rodrigo, dark hallway behind him, tension",
       "movimento_video": null,
       "duracao_min_s": 3
     },
@@ -79,7 +79,7 @@
       ],
       "enquadramento": "plano médio",
       "movimento": "push-in",
-      "prompt": "vertical 9:16 carckhetic medium shot of rodrigo leaning over the tiny kitchen table tossing a stapled stack of papers next to a still-steaming aluminum cup, calm sarcastic expression, jessica seated in the foreground edge of frame stiffening, fluorescent light, cold mood creeping into the warm kitchen",
+      "prompt": "vertical 9:16 cinematic medium shot of rodrigo leaning over the tiny kitchen table tossing a stapled stack of papers next to a still-steaming aluminum cup, calm sarcastic expression, jessica seated in the foreground edge of frame stiffening, fluorescent light, cold mood creeping into the warm kitchen",
       "movimento_video": null,
       "duracao_min_s": 3
     },
@@ -92,7 +92,7 @@
       ],
       "enquadramento": "detalhe",
       "movimento": "push-in",
-      "prompt": "vertical 9:16 carckhetic extreme close-up detail of a stapled contract on a worn kitchen table with blurred unreadable printed lines, a man's hand in a grey suit sleeve slowly twisting a gold wedding ring on his finger beside it, aluminum cup at the edge of frame, harsh fluorescent light, menacing atmosphere, no readable text",
+      "prompt": "vertical 9:16 cinematic extreme close-up detail of a stapled contract on a worn kitchen table with blurred unreadable printed lines, a man's hand in a grey suit sleeve slowly twisting a gold wedding ring on his finger beside it, aluminum cup at the edge of frame, harsh fluorescent light, menacing atmosphere, no readable text",
       "movimento_video": null,
       "duracao_min_s": 3
     },
@@ -105,7 +105,7 @@
       ],
       "enquadramento": "close-up",
       "movimento": "shake",
-      "prompt": "vertical 9:16 carckhetic close-up of jessica's trembling hands pressed on a stapled contract, fingers frozen mid-count, her face above slightly out of focus with wet eyes holding back tears, lips pressed tight, cold fluorescent light",
+      "prompt": "vertical 9:16 cinematic close-up of jessica's trembling hands pressed on a stapled contract, fingers frozen mid-count, her face above slightly out of focus with wet eyes holding back tears, lips pressed tight, cold fluorescent light",
       "movimento_video": null,
       "duracao_min_s": 3
     },
@@ -118,7 +118,7 @@
       ],
       "enquadramento": "plano médio",
       "movimento": "pull-out",
-      "prompt": "vertical 9:16 carckhetic medium shot of rodrigo at the kitchen doorway turning his back, his hand on the light switch, cold victorious profile smile, the fluorescent tube light going out, half the frame falling into darkness",
+      "prompt": "vertical 9:16 cinematic medium shot of rodrigo at the kitchen doorway turning his back, his hand on the light switch, cold victorious profile smile, the fluorescent tube light going out, half the frame falling into darkness",
       "movimento_video": null,
       "duracao_min_s": 3
     },
@@ -131,7 +131,7 @@
       ],
       "enquadramento": "plano médio",
       "movimento": "pull-out",
-      "prompt": "vertical 9:16 carckhetic medium shot of jessica alone in the dark service kitchen, lit only by the faint blue glow of the gas stove flame, clutching the stapled contract tight against her chest, eyes wide and glassy staring at the empty plastic chair, an untouched aluminum cup of coffee cooling on the table in front of her, deep shadows, lonely and frightened",
+      "prompt": "vertical 9:16 cinematic medium shot of jessica alone in the dark service kitchen, lit only by the faint blue glow of the gas stove flame, clutching the stapled contract tight against her chest, eyes wide and glassy staring at the empty plastic chair, an untouched aluminum cup of coffee cooling on the table in front of her, deep shadows, lonely and frightened",
       "movimento_video": "The camera slowly pulls back as the stove flame flickers on her face and the last thin wisp of steam from the cup fades away, her grip tightening on the papers.",
       "duracao_min_s": 4
     }

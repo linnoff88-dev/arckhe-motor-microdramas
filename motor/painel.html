@@ -1,4 +1,35 @@
-<!DOCTYPE html> <html lang="pt-BR"> <head> <meta charset="utf-8"> <meta name="viewport" content="width=device-width,initial-scale=1"> <title>Estúdio de microdramas</title> <link rel="manifest" href="/"> <link rel="icon" href="/"> <meta name="theme-color" content="#0a0a14"> <style>:root{--bg:#0a0a14;--bg2:#14141f;--card:#1a1a2e;--line:#26263a;--txt:#e8e6e0;--mut:#9a97a8;--amb:#6C67BD;--ok:#10B981;--err:#EF4444}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--txt);font:15px/1.45 Inter,system-ui,sans-serif}h1,h2,h3{font-family:Sora,Inter,system-ui,sans-serif;margin:0}button{font:inherit;cursor:pointer;border-radius:10px;border:1px solid var(--line);background:var(--bg2);color:var(--txt);padding:6px 12px}button.pri{background:var(--amb);color:#0a0a14;border-color:var(--amb);font-weight:700}button:disabled{opacity:.45;cursor:default}select,textarea{font:inherit;background:var(--bg);color:var(--txt);border:1px solid var(--line);border-radius:8px;padding:6px}header{position:sticky;top:0;z-index:5;display:flex;gap:16px;align-items:center;flex-wrap:wrap;padding:12px 20px;background:var(--bg2);border-bottom:1px solid var(--line)}header h1{font-size:18px}header h1 b{color:var(--amb)}.chip{font-size:13px;color:var(--mut);border:1px solid var(--line);border-radius:999px;padding:3px 10px}.chip.on{color:var(--amb);border-color:var(--amb)}.wrap{display:grid;grid-template-columns:240px 1fr;min-height:calc(100vh - 58px)}nav{border-right:1px solid var(--line);padding:14px}nav a{display:block;padding:8px 10px;border-radius:8px;color:var(--txt);text-decoration:none;margin-bottom:4px}nav a.on{background:var(--card);outline:1px solid var(--amb)}nav small{display:block;color:var(--mut);font-size:12px}main{padding:18px 22px;min-width:0}.abas{display:flex;gap:6px;margin:14px 0}.abas button.on{border-color:var(--amb);color:var(--amb)}.acoes{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 18px}.ep{margin:22px 0 8px;color:var(--amb);font-size:14px;letter-spacing:.06em;text-transform:uppercase}.cena{background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:14px;margin-bottom:14px}.cena .cab{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;margin-bottom:10px}.cena .cab span{color:var(--mut);font-size:13px}.suja{color:var(--amb)!important}.planos{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}.plano{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px;display:flex;flex-direction:column;gap:8px}.plano.aprovado{border-color:var(--ok)}.plano .tit{display:flex;justify-content:space-between;gap:8px;font-size:13px;color:var(--mut)}.plano .tit span{text-align:right}.plano .tit b{color:var(--txt)}.foto{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:8px;background:#000}.takes{display:flex;gap:6px;flex-wrap:wrap}.takes img,.takes video{width:52px;aspect-ratio:9/16;object-fit:cover;border-radius:6px;border:2px solid transparent;cursor:pointer;background:#000}.takes .esc{border-color:var(--amb)}.fala{font-size:14px;border-top:1px solid var(--line);padding-top:8px}.fala q{display:block;margin-bottom:6px}.fala .pensa{color:var(--amb);font-style:italic}audio{width:100%;height:32px}.tom{display:flex;gap:6px;align-items:center;font-size:13px;margin-top:4px}.tom audio{flex:1}textarea{width:100%;min-height:44px;resize:vertical;font-size:13px}.nota-aberta{border-color:var(--amb)}.linha{display:flex;gap:6px;flex-wrap:wrap;align-items:center}.elenco{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:12px}.elenco figure{margin:0;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:8px}.elenco img{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:8px}figcaption{font-size:13px;color:var(--mut);margin-top:6px}figcaption b{color:var(--txt);display:block}.filmes{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px}.filmes video{width:100%;aspect-ratio:9/16;background:#000;border-radius:10px}.barra{height:8px;background:var(--line);border-radius:99px;overflow:hidden;margin:8px 0}.barra i{display:block;height:100%;background:var(--amb)}#aviso{position:fixed;bottom:16px;right:16px;max-width:420px;background:var(--card);border:1px solid var(--amb);border-radius:12px;padding:10px 14px;display:none}.vazio{color:var(--mut);padding:30px 0}@media (max-width:760px){.wrap{grid-template-columns:1fr}nav{border-right:0;border-bottom:1px solid var(--line)}}</style> </head> <body> <header> <h1>Estúdio de <b>microdramas</b></h1> <span class="chip" id="gpu">placa: …</span> <span class="chip" id="mem">memória: …</span> <span class="chip" id="tarefa">nenhuma tarefa</span> </header> <div class="wrap"> <nav id="lista"></nav> <main id="main"><p class="vazio">Escolha uma história.</p></main> </div> <div id="aviso"></div> <script> const $ = s => document.querySelector(s);
+<!DOCTYPE html> <html lang="pt-BR"> <head> <script> (function () {
+    try {
+      var html = document.documentElement;
+      var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+      var p = clone(DEF);
+      function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
+      try {
+        var raw = localStorage.getItem('arckhe.prefs');
+        if (raw) {
+          var parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === 'object') {
+            for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k];
+          }
+        }
+      } catch (e) { p = clone(DEF); }
+      var THEMES = { 'papel': { attr: 'papel', cs: 'light' }, 'sepia': { attr: 'sepia', cs: 'light' }, 'escuro': { attr: 'escuro', cs: 'dark' }, 'dark': { attr: 'escuro', cs: 'dark' } };
+      var t = THEMES[p.theme] || THEMES['papel'];
+      html.setAttribute('data-theme', t.attr);
+      html.style.colorScheme = t.cs;
+      var font = (p.font === 'sans' || p.font === 'hyperlegible') ? p.font : 'serif';
+      html.setAttribute('data-font', font);
+      var s = html.style;
+      var scale = (+p.fontScale || 100);
+      s.setProperty('--fontscale', scale + '%');
+      html.setAttribute('data-fontscale', String(scale));
+      var lw = (+p.lineWidth || 66);
+      s.setProperty('--measure', lw + 'ch');
+      html.setAttribute('data-line-width', lw <= 62 ? 'estreito' : (lw >= 70 ? 'largo' : 'medio'));
+    } catch (err) {
+      try { document.documentElement.setAttribute('data-theme', 'papel'); document.documentElement.style.colorScheme = 'light'; } catch (e) {}
+    }
+  })(); </script> <meta charset="utf-8"> <meta name="viewport" content="width=device-width,initial-scale=1"> <title>Estúdio de microdramas</title> <link rel="manifest" href="/"> <link rel="icon" href="/"> <meta name="theme-color" content="#0a0a14"> <style>:root{--bg:#0a0a14;--bg2:#14141f;--card:#1a1a2e;--line:#26263a;--txt:#e8e6e0;--mut:#9a97a8;--amb:#6C67BD;--ok:#10B981;--err:#EF4444}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--txt);font:15px/1.45 Inter,system-ui,sans-serif}h1,h2,h3{font-family:Sora,Inter,system-ui,sans-serif;margin:0}button{font:inherit;cursor:pointer;border-radius:10px;border:1px solid var(--line);background:var(--bg2);color:var(--txt);padding:6px 12px}button.pri{background:var(--amb);color:#0a0a14;border-color:var(--amb);font-weight:700}button:disabled{opacity:.45;cursor:default}select,textarea{font:inherit;background:var(--bg);color:var(--txt);border:1px solid var(--line);border-radius:8px;padding:6px}header{position:sticky;top:0;z-index:5;display:flex;gap:16px;align-items:center;flex-wrap:wrap;padding:12px 20px;background:var(--bg2);border-bottom:1px solid var(--line)}header h1{font-size:18px}header h1 b{color:var(--amb)}.chip{font-size:13px;color:var(--mut);border:1px solid var(--line);border-radius:999px;padding:3px 10px}.chip.on{color:var(--amb);border-color:var(--amb)}.wrap{display:grid;grid-template-columns:240px 1fr;min-height:calc(100vh - 58px)}nav{border-right:1px solid var(--line);padding:14px}nav a{display:block;padding:8px 10px;border-radius:8px;color:var(--txt);text-decoration:none;margin-bottom:4px}nav a.on{background:var(--card);outline:1px solid var(--amb)}nav small{display:block;color:var(--mut);font-size:12px}main{padding:18px 22px;min-width:0}.abas{display:flex;gap:6px;margin:14px 0}.abas button.on{border-color:var(--amb);color:var(--amb)}.acoes{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 18px}.ep{margin:22px 0 8px;color:var(--amb);font-size:14px;letter-spacing:.06em;text-transform:uppercase}.cena{background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:14px;margin-bottom:14px}.cena .cab{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;margin-bottom:10px}.cena .cab span{color:var(--mut);font-size:13px}.suja{color:var(--amb)!important}.planos{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}.plano{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px;display:flex;flex-direction:column;gap:8px}.plano.aprovado{border-color:var(--ok)}.plano .tit{display:flex;justify-content:space-between;gap:8px;font-size:13px;color:var(--mut)}.plano .tit span{text-align:right}.plano .tit b{color:var(--txt)}.foto{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:8px;background:#000}.takes{display:flex;gap:6px;flex-wrap:wrap}.takes img,.takes video{width:52px;aspect-ratio:9/16;object-fit:cover;border-radius:6px;border:2px solid transparent;cursor:pointer;background:#000}.takes .esc{border-color:var(--amb)}.fala{font-size:14px;border-top:1px solid var(--line);padding-top:8px}.fala q{display:block;margin-bottom:6px}.fala .pensa{color:var(--amb);font-style:italic}audio{width:100%;height:32px}.tom{display:flex;gap:6px;align-items:center;font-size:13px;margin-top:4px}.tom audio{flex:1}textarea{width:100%;min-height:44px;resize:vertical;font-size:13px}.nota-aberta{border-color:var(--amb)}.linha{display:flex;gap:6px;flex-wrap:wrap;align-items:center}.elenco{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:12px}.elenco figure{margin:0;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:8px}.elenco img{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:8px}figcaption{font-size:13px;color:var(--mut);margin-top:6px}figcaption b{color:var(--txt);display:block}.filmes{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px}.filmes video{width:100%;aspect-ratio:9/16;background:#000;border-radius:10px}.barra{height:8px;background:var(--line);border-radius:99px;overflow:hidden;margin:8px 0}.barra i{display:block;height:100%;background:var(--amb)}#aviso{position:fixed;bottom:16px;right:16px;max-width:420px;background:var(--card);border:1px solid var(--amb);border-radius:12px;padding:10px 14px;display:none}.vazio{color:var(--mut);padding:30px 0}@media (max-width:760px){.wrap{grid-template-columns:1fr}nav{border-right:0;border-bottom:1px solid var(--line)}}/* arckhe-reading-controls */html[data-theme=papel]{--bg:#F7F4EC;--bg2:#EFEAD9;--card:#FFFFFF;--line:#E2DACB;--txt:#23201A;--mut:#6B6459;--amb:#6C67BD;--amb2:#AA85B1;--sky:#697B93}html[data-theme=sepia]{--bg:#F1E9D8;--bg2:#E9DFC8;--card:#FBF6E9;--line:#D9CBAE;--txt:#332A1C;--mut:#7C6A50;--amb:#6C67BD;--amb2:#AA85B1;--sky:#5A6E82}html[data-font=sans]{--serif:var(--sans)}html[data-font=hyperlegible]{--serif:"Atkinson Hyperlegible",system-ui,sans-serif;--sans:"Atkinson Hyperlegible",system-ui,sans-serif}html[data-fontscale="112"]{zoom:1.12}html[data-fontscale="125"]{zoom:1.25}html[data-fontscale="90"]{zoom:.9}html[data-line-width="62"],html[data-line-width=estreito]{--read:54ch}html[data-line-width="70"],html[data-line-width=largo]{--read:66ch}.rc-panel{position:fixed;left:14px;bottom:14px;z-index:9998;display:flex;flex-wrap:wrap;gap:4px;max-width:min(560px,calc(100vw - 28px));padding:6px;border-radius:12px;background:color-mix(in srgb,var(--bg,#0E0D14) 85%,transparent);border:1px solid var(--line,#2A2637);backdrop-filter:blur(8px)}.rc-group{display:flex;overflow:hidden;border:1px solid var(--line,#2A2637);border-radius:8px}.rc-btn{background:transparent;border:0;border-right:1px solid var(--line,#2A2637);color:var(--muted,#948DA6);font:600 11px/1 var(--mono,ui-monospace,monospace);letter-spacing:.04em;padding:6px 9px;cursor:pointer}.rc-group .rc-btn:last-child{border-right:0}.rc-btn:hover{color:var(--ink,#ECE6D9);background:rgba(128,128,128,.14)}.rc-btn.is-active,.rc-btn[aria-pressed=true]{background:var(--accent,#6C67BD);color:var(--accent-ink,#FFFFFF)}@media(max-width:640px){.rc-panel{left:8px;right:8px;max-width:none}}</style> </head> <body> <header> <h1>Estúdio de <b>microdramas</b></h1> <span class="chip" id="gpu">placa: …</span> <span class="chip" id="mem">memória: …</span> <span class="chip" id="tarefa">nenhuma tarefa</span> </header> <div class="wrap"> <nav id="lista"></nav> <main id="main"><p class="vazio">Escolha uma história.</p></main> </div> <div id="aviso"></div> <script> const $ = s => document.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let H = null, hid = null, aba = 'planos', rodando = false, nomes = {};
 
@@ -106,4 +137,45 @@ async function maquina(){
 }
 window.addEventListener('hashchange', ()=>{ hid = decodeURIComponent(location.hash.slice(1)); lista(); carrega(); });
 hid = decodeURIComponent(location.hash.slice(1)) || null;
-lista().then(carrega); maquina(); setInterval(maquina, 4000); </script> </body> </html> 
+lista().then(carrega); maquina(); setInterval(maquina, 4000); </script> <script> (function () {
+  try {
+    var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+    var p = {};
+    try { var raw = localStorage.getItem('arckhe.prefs');
+      if (raw) { var j = JSON.parse(raw); if (j && typeof j === 'object') p = j; } } catch (e) {}
+    var html = document.documentElement;
+    function set(k, v) { p[k] = v; try { localStorage.setItem('arckhe.prefs', JSON.stringify(p)); } catch (e) {} apply(); }
+    function apply() {
+      var t = p.theme || DEF.theme; if (t === 'dark') t = 'escuro';
+      var f = p.font || DEF.font; var s = p.fontScale || DEF.fontScale; var w = p.lineWidth || DEF.lineWidth;
+      html.setAttribute('data-theme', t);
+      try { html.style.colorScheme = (t === 'escuro') ? 'dark' : 'light'; } catch (e) {}
+      html.setAttribute('data-font', f);
+      html.setAttribute('data-fontscale', String(s));
+      html.setAttribute('data-line-width', String(w));
+      var sel = '[data-arckhe-set-theme],[data-arckhe-set-font],[data-arckhe-set-fontscale],[data-arckhe-set-linewidth]';
+      document.querySelectorAll(sel).forEach(function (b) {
+        var key, val;
+        if (b.hasAttribute('data-arckhe-set-theme')) { key = 'theme'; val = b.getAttribute('data-arckhe-set-theme'); }
+        else if (b.hasAttribute('data-arckhe-set-font')) { key = 'font'; val = b.getAttribute('data-arckhe-set-font'); }
+        else if (b.hasAttribute('data-arckhe-set-fontscale')) { key = 'fontScale'; val = b.getAttribute('data-arckhe-set-fontscale'); }
+        else { key = 'lineWidth'; val = b.getAttribute('data-arckhe-set-linewidth'); }
+        var cur = p[key] != null ? String(p[key]) : String(DEF[key]);
+        if (key === 'theme' && cur === 'dark') cur = 'escuro';
+        var on = cur === String(val);
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+        b.classList.toggle('is-active', on);
+      });
+    }
+    document.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-arckhe-set-theme],[data-arckhe-set-font],[data-arckhe-set-fontscale],[data-arckhe-set-linewidth]');
+      if (!b) return;
+      if (b.hasAttribute('data-arckhe-set-theme')) set('theme', b.getAttribute('data-arckhe-set-theme'));
+      else if (b.hasAttribute('data-arckhe-set-font')) set('font', b.getAttribute('data-arckhe-set-font'));
+      else if (b.hasAttribute('data-arckhe-set-fontscale')) set('fontScale', +b.getAttribute('data-arckhe-set-fontscale'));
+      else set('lineWidth', +b.getAttribute('data-arckhe-set-linewidth'));
+    });
+    apply();
+  } catch (err) {}
+})(); </script>
+</body> </html> 
